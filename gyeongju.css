@@ -1,0 +1,417 @@
+@charset "UTF-8";
+*{margin: 0;padding: 0;}
+ul{list-style: none;}
+img{vertical-align: top; border: 0;}
+a{text-decoration: 0; color: black;}
+/* *{background-color: #eaf2fc;} */
+header .top{
+    width: 100%;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+header .topright{
+    width: 100%; height: 30px;
+    background-color: #fff;
+    display: flex;
+    justify-content: end;
+    padding-top: 10px; box-sizing: border-box;
+    margin-right: 110px;
+}
+header .topright>li{
+    margin-right: 15px;
+    font-size: 14px;
+}
+header .topright .dragon img{margin-top: -2px;}
+header .topright>li>a img{margin-right: 5px;}
+header .topright .ko i{margin-left: 5px;}
+
+header .main-menu{
+    width: 100%; height: 81px;
+    background-color: #fff;
+    display: flex;  
+    justify-content: space-around;
+}
+header .main-menu .headlogo{
+    transition: all 0.3s;
+    overflow: hidden;
+}
+header .main-menu .headlogo:hover{transform: scale(1.1);}
+header .main-menu .gnb{
+    display: flex;
+    margin-top: 15px;
+    margin-left: 100px;
+    
+}
+header .main-menu .gnb>li{
+    margin-right: 50px;
+    font-weight: 700;
+    font-size: 20px;
+    transition: all 0.3s;
+}
+header .main-menu .reservation{
+    display: flex;
+    margin-top: 15px;
+}
+header .main-menu .reservation>li{
+    width: 69px; height: 35px;
+    margin-right: 10px;
+    background-color: #fff;
+    border: 1px solid rgba(128, 128, 128, 0.298);
+    border-radius: 40px;
+    cursor: pointer;
+    text-align: center;
+    line-height: 35px;
+}
+header .main-menu .reservation>li:last-child{margin-right: 0px;}
+header .main-menu .reservation>li:nth-child(1){
+    width: 107px;
+    background-image: url(images/smart.png);
+    text-align: center;
+    border: none;
+    margin-top: 2px;
+}
+header .main-menu .reservation>li:nth-child(1) a{
+    color: white;
+    font-weight: 500;
+}
+header .main-menu .reservation>li:nth-child(1):hover a{color: yellow;}
+header .main-menu .gnb>li:hover{
+    border-bottom: 3px solid #ff8238;
+}
+/* 메인 배너 */
+section .main-banner{
+    height: 680px;
+    background-image: url(images/main-banner.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    position: relative;
+    margin-top: 100px;
+}
+section .main-banner .bannercat{
+    display: flex;
+    justify-content: space-between;
+}
+section .main-banner .bannercat img{
+    width: 750px; height: 500px;
+    margin: 12px 0 0 35px;
+}
+section .main-banner .bannercat .arrow{
+    width: 50px; height: 50px;
+    background-color: #ffffffb7;
+    border-radius: 50px;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    overflow: hidden;
+    margin: 250px 20px 0px;
+}
+section .main-banner .bannercat .arrow i{
+    font-size: 15px;
+}
+section .main-banner .bannercat .arrow:hover{
+    transform: scale(1.1);
+}
+
+
+
+/* 운휴일정, 비디오 */
+section .main-banner .action-date{
+    display: flex;
+    width: 100%;
+    height: 200px;
+    align-items: end;
+}
+section .main-banner .action-date .ticket{
+    position: relative;
+}
+section .main-banner .action-date .ticket::after{
+    content: "드라켄";
+    display: block;
+    font-size: 22px;
+    color: #3d89e5;
+    position: absolute;
+    left: 540px; top: 50px;
+}
+section .main-banner .action-date .ticket::before{
+    content: "운휴일정";
+    display: block;
+    width: 141px; height: 56px;
+    background-color: #fff;
+    font-size: 22px;
+    border: 1px solid white;
+    border-radius: 50px;
+    position: absolute;
+    left: 15px; top: 35px;
+    text-align: center;
+    line-height: 56px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+section .main-banner .action-date .getvideo img{
+    width: 350px;
+    margin-bottom: 120px;
+}
+
+/* 우대혜택 */
+section .benefit{
+    background-color: #eaf2fc;
+    padding-top: 200px;
+    padding-bottom: 200px;
+    box-sizing: border-box;
+    /* overflow: hidden; */
+}
+section .benefit .bene-gud{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    /* margin-left: 15px; */
+}
+section .benefit .bene-gud .guide{
+    flex-shrink: 0;
+    margin-left: 150px;
+    margin-top: 50px;
+    box-sizing: border-box;
+}
+section .benefit .bene-gud .guide>li h1{
+    font-size: 50px;
+}
+section .benefit .bene-gud .guide>li p{
+    color: #5d6a86;
+    font-size: 18px;
+}
+section .benefit .bene-gud .guide>li a img{
+    margin-top: 100px;
+}
+section .benefit .bene-gud .guide>li:last-child{
+    transition: all 0.3s;
+    overflow: hidden;
+    margin-left: 50px;
+}
+section .benefit .bene-gud .guide>li:last-child:hover{transform: scale(1.1);}
+section .benefit .bene-gud .benefit-image{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    /* margin-left: 50px; box-sizing: border-box; */
+}
+section .benefit .bene-gud .benefit-image>li{
+    margin-right: 30px;
+}
+section .benefit .bene-gud .benefit-image>li:nth-child(even){
+    margin-top: 50px;
+}
+section .benefit .bene-gud .benefit-image>li:last-child{margin-right: 0px;}
+
+/* hover */
+section .benefit .bene-gud .benefit-image>li:nth-child(odd){overflow: hidden;}
+section .benefit .bene-gud .benefit-image>li:nth-child(odd) img{
+    transition: all 0.3s;
+}
+section .benefit .bene-gud .benefit-image>li:nth-child(odd):hover img{
+    transform: scale(1.1);
+}
+section .benefit .bene-gud .benefit-image>li:nth-child(even):hover img{
+    animation: elivetor 1s ease-in-out infinite alternate;
+}
+@keyframes elivetor{
+    0%{transform: translateY(-30px);}
+    100%{transform: translateY(-50px);}
+}
+
+
+/* 슬라이드버튼 */
+section .benefit .benefit-slide{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 30px;
+}
+section .benefit .benefit-slide>li{
+    width: 50px; height: 50px;
+    font-size: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    line-height: 50px;
+    color: #0000005e;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+section .benefit .benefit-slide>li:nth-child(1){
+    margin-right: 10px;
+}
+section .benefit .benefit-slide>li:hover{transform: scale(1.1);}
+
+
+/* 어트랙션 추천 */
+section .life{
+    background-color: #eaf2fc;
+    padding-bottom: 200px;
+    box-sizing: border-box;
+}
+section .life .dracen-detail>li{
+    margin-left: 150px;
+    box-sizing: border-box;
+}
+section .life .dracen-detail>li h1{
+    font-size: 50px;
+}
+section .life .dracen-detail>li p{
+    color: #5d6a86;
+    font-size: 18px;
+}
+section .life .life-content{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+section .life .life-content>ul{margin-right: 50px;}
+section .life .life-content .dracen>li:nth-child(2){
+    margin-top: 100px;
+    margin-left: 120px;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+section .life .life-content .dracen>li:hover{
+    animation: scrolling 1s ease-in-out infinite alternate;
+}
+@keyframes scrolling{
+    0%{transform: translateY(-20px);}
+    100%{transform: translateY(-30px);}
+}
+section .life .life-content .life-images>ul{
+    display: flex;
+    overflow: hidden;
+}
+section .life .life-content .life-images>ul>li{
+    margin-right: 30px;
+}
+section .life .life-content .life-images .firstline{margin-bottom: 30px;}
+section .life .life-content .life-images>ul>li img{transition: all 0.3s;}
+section .life .life-content .life-images>ul>li:hover img{transform: scale(1.1);}
+
+/* review */
+section .review{
+    background-color: #eaf2fc;
+    padding-bottom: 200px;
+    box-sizing: border-box;
+}
+section .review .review-tit>li{
+    margin-left: 150px;
+    box-sizing: border-box;
+}
+section .review .review-tit>li h1{
+    font-size: 50px;
+}
+section .review .review-tit>li p{
+    color: #5d6a86;
+    font-size: 18px;
+}
+section .review .realReview{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 50px;
+}
+section .review .realReview>li{
+    margin-right: 30px;
+}
+section .review .realReview>li:nth-child(2){margin-top: 10px;}
+section .review .realReview>li:last-child{
+    margin-right: 0px;
+    margin-top: 19px;
+}
+
+/* 슬라이드버튼 */
+section .review .slar-btn{
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 30px;
+    margin-top: 30px;
+}
+section .review .slar-btn>li{
+    width: 50px; height: 50px;
+    font-size: 18px;
+    border-radius: 50%;
+    cursor: pointer;
+    background-color: rgba(255, 255, 255, 0.9);
+    text-align: center;
+    line-height: 50px;
+    color: #0000005e;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+section .review .slar-btn>li:nth-child(1){
+    margin-right: 10px;
+}
+section .review .slar-btn>li:hover{transform: scale(1.1);}
+
+/* footer */
+footer{
+    background-color: #eaf2fc;
+    text-align: center;
+    background-image: url(images/pooter-bg_58.png);
+    padding-bottom: 50px; box-sizing: border-box;
+}
+footer .subscribetxt{
+    color: #203bf5;
+    text-align: center;
+    margin-left: 50px;
+}
+footer .subscribetxt h1{font-weight: 800;}
+footer .subscribe-btn{
+    position: relative;
+    margin-top: 30px;
+}
+footer .subscribe-btn input{
+    width: 587px; height: 86px;
+    background-image: url(images/sub-btn.png);
+    background-repeat: no-repeat;
+    border: none;
+    outline: none;
+    padding-left: 20px; box-sizing: border-box;
+    cursor: pointer;
+}
+footer .subscribe-btn input::placeholder{
+    color: #e3e3e3;
+    font-size: 24px;
+}
+footer .subscribe-btn .tutle{
+    position: absolute;
+    left: 650px; top: -90px;
+}
+
+footer .footer-menu{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 100px;
+}
+footer .footer-menu .logo{
+    transition: all 0.3s;
+    overflow: hidden;
+}
+footer .footer-menu .logo:hover{transform: scale(1.1);}
+footer .footer-menu .footer-gnb{
+    display: flex;
+}
+footer .footer-menu .footer-gnb>li{
+    margin-right: 50px;
+    font-weight: 700;
+    font-size: 20px;
+    transition: all 0.3s;
+}
+footer .footer-menu .footer-gnb>li:last-child{margin-right: 0px;}
+footer .footer-menu .footer-gnb>li:hover{transform: scale(1.1);}
+
+footer .footer-menu .sns .snslogo{
+    display: flex;
+}
+footer .footer-menu .sns .snslogo>li{
+    margin-right: 15px;
+    transition: all 0.3s;
+    overflow: hidden;
+}
+footer .footer-menu .sns .snslogo>li:last-child{margin-right: 0px;}
+footer .footer-menu .sns .snslogo>li:hover{transform: scale(1.1);}
